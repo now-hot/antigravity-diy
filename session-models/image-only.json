@@ -1,0 +1,3 @@
+{
+  "modelId": "(?:^|[/@:])(?:(?:chat)?gpt[-_.]?image(?:[-_.]?(?:\\d+|latest|mini))?|dall[-_.]?e(?:[-_.]?\\d+)?|imagen[-_.]?\\d+|gemini[-_.][a-z0-9._-]*[-_.]image(?:[-_.]generation)?|nano[-_.]?banana|flux[-_.]?\\d+|stable[-_.]?diffusion|sdxl|seedream|qwen[-_.]image(?:[-_.]edit)?|midjourney)(?:[-_.:@/]|$)"
+}
